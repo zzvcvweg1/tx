@@ -344,6 +344,9 @@ style.innerHTML = `
   .game_header, .container, #game_window, .content_single, .footer, .footer hr {
     border-color: white;
   }
+  #visit_window button, #election_night_window button, #new_game_window button, #feedback_window button { 
+    margin: 0.5em 0;
+  }
   .game_header {
     border-width: 3px;
     background-image: linear-gradient(to bottom, #4F484E, #494248);
@@ -935,7 +938,7 @@ async function handleMutations(mutationsList, observer) {
  const pvswitcher_button = document.getElementById("pvswitcher");
     if (pvswitcher_button) {
         if (pvswitcher_button.textContent === "PV Estimate") {
-            pvswitcher_button.textContent = "Popular Vote Estimate";
+            pvswitcher_button.textContent = "PV Estimate";
         } else if (pvswitcher_button.textContent === "Switch to State Estimate") {
             pvswitcher_button.textContent = "Switch to County Estimate";
         }
