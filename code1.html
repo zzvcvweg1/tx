@@ -250,7 +250,7 @@ jet_data = {
     "innerWindowColor": "#3775CF",
     "bannerImageUrl": "https://i.postimg.cc/HkNfMrtQ/Untitled-25-July-2026-at-10-04-25-2.png",
     "backgroundImageUrl": "https://i.postimg.cc/YqS7bFLc/background-tx2026-5.jpg",
-    "endingTextColor": "#FFFFFF",
+    "endingTextColor": "#000000",
     "customQuote": ""
 }
 
@@ -357,9 +357,6 @@ style.innerHTML = `
     margin-right: auto;
     border-style: double;
     border-color: #C9C9C9;
-  }
-  #final_results_description {
-    color: #FFFFFF !important;
   }
   #map_footer {
     padding-top: 3em;
@@ -960,7 +957,7 @@ async function handleMutations(mutationsList, observer) {
     if (overall_result) {
         const overall_result_header = overall_result.children[0];
         if (overall_result_header && (overall_result_header.textContent.includes("ELECTORAL VOTES") || overall_result_header.textContent.includes("DELEGATES"))) {
-            overall_result_header.textContent = "COUNTIES WON";
+            overall_result_header.textContent = "TOTAL PERCENTAGE";
         }
     }
 
