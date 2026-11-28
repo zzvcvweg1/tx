@@ -274,6 +274,15 @@ document.getElementById("header").src = "https://i.postimg.cc/fbn5D3Gn/5F150719-
 
 document.body.background = "https://i.postimg.cc/YqS7bFLc/background-tx2026-5.jpg";
 
+campaignTrail_temp.credits = "<button onclick='credits()'>Talafreakos</button>"
+
+window.credits = function () {
+    const creditsList = ["Lead Developer:", "Ryker", " ", "Writers:", "Ryker", "barbecue_saucer", "byur3n", "seemsian", "culturevulture", "sailor_neptune_9", " ", "Coders:", "platypus5006", "viva_wellstone (Jacob)"]
+    const text = "DEEP IN THE HEART:\n\n" + creditsList.join('\n');
+
+    alert(text);
+}
+
 document.head.innerHTML += "<style>#results_container {color:#000000;} .inner_window_w_desc {background-color:transparent!important;}</style>";
 
 document.title = "2026 TX Senate: Deep in the Heart";
