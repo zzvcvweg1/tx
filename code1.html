@@ -302,13 +302,13 @@ $("#site_credits p").css({"color": "white"});
 $("#site_credits a").css({"color": "white"});
 
 campaignTrail_temp.modBoxTheme = {
-    "header_color": "#4C454B",
+    "header_color": "#4B444A",
     "header_image_url": "",
     "header_text_color": "#fff",
     "description_text_color": "#000000",
     "description_background_color": "#f8f8f8",
-    "main_color": "#3775CF",
-    "secondary_color": "#D28D34",
+    "main_color": "#3470C5",
+    "secondary_color": "#C78A38",
     "ui_text_color": "#ffffff"
 }
 
@@ -320,19 +320,28 @@ style.id = 'dynamic-style';
 style.innerHTML = `
   .campaign_trail_start_emphasis {
     background-color: #4C454B;
+    background-image: linear-gradient(to bottom, #514A50, #454044);
   }
   #game_window {
-    background: linear-gradient(#3775CF 60%, #245296) !important;
+    background: linear-gradient(#3775CF 25%, #3470C5 55%, #2D60AA 100%) !important;
+  }
+  .container {
+    background-image: linear-gradient(to bottom, #D28D34, #CD8933 55%, #C58532);
   }
   #state_info h3, #overall_result h3, #state_result h3 {
     background-color: #D28D34;
     color: white;
+  }
+  #state_info h3, #overall_result h3, #state_result h3,
+  .overlay_window h3, .inner_window_question h3 {
+    background-image: linear-gradient(to bottom, #CD903E, #C18431);
   }
   .game_header, .container, #game_window, .content_single, .footer, .footer hr {
     border-color: white;
   }
   .game_header {
     border-width: 3px;
+    background-image: linear-gradient(to bottom, #514A50, #454044);
   }
   .game_header h2 {
     font-style: normal;
@@ -345,6 +354,7 @@ style.innerHTML = `
     position: relative;
     width: 35%;
     background-color: #F8F8F8;
+    background-image: linear-gradient(to bottom, #FCFCFC, #F1F1F1);
     margin-left: auto;
     margin-right: auto;
     border-style: double;
@@ -387,6 +397,9 @@ style.innerHTML = `
   #state_result_container {
     background-color: #3775CF;
   }
+  #overall_result_container, #state_result_container {
+    background-image: linear-gradient(to bottom, #3775CF, #326ABD);
+  }
 .inner_window_sign_display { top: 2em; }
 
 #running_mate_pic { height: 32%; margin-right: 10em; margin-top: 1em; }
@@ -405,6 +418,7 @@ style.innerHTML = `
   }
   #menu_container {
     background-color: #3775CF !important;
+    background-image: linear-gradient(to bottom, #3775CF, #326ABD) !important;
   }
   a:-webkit-any-link {
     color: #4C454B;
