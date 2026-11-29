@@ -400,14 +400,25 @@ style.innerHTML = `
     color: #FFFFFF !important;
   }
   #results_container > .person_image.ending-portrait {
-    width: auto !important;
+    float: left !important;
+    width: min(36%, 390px) !important;
     height: auto !important;
-    max-width: min(27%, 278px) !important;
-    max-height: min(278px, 45vh) !important;
+    max-width: min(36%, 390px) !important;
+    min-width: 290px !important;
+    max-height: 360px !important;
+    margin: 0 20px 10px 0 !important;
     object-fit: contain;
     object-position: center;
     border: none !important;
     box-shadow: none !important;
+  }
+  @media (max-width: 1100px) {
+    #results_container > .person_image.ending-portrait {
+      width: min(34%, 340px) !important;
+      max-width: min(34%, 340px) !important;
+      min-width: 240px !important;
+      max-height: 320px !important;
+    }
   }
   #map_footer {
     padding-top: 3em;
