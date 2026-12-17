@@ -8,7 +8,7 @@ campaignTrail_temp.election_json = [
             "summary": "It looked to be another average midterm. Then came Watergate and Richard Nixon’s resignation. Here in Maine, popular two-term governor Ken Curtis can’t run again.<p>In his place, the Democrats have nominated George Mitchell, a South Portland lawyer running on a “One Maine” platform.</p><p>His Republican opponent is James Erwin, the former attorney general who came within 890 votes of beating Curtis in 1970.</p><p>Then there’s Jim Longley. The Lewiston insurance man missed the filing deadline for the Democratic primary. Now he’s running as an independent on a promise to cut waste in Augusta.</p><p>With prices going up and public confidence in government at a low ebb, this ought to be a walk for Mitchell. Just how many votes can Longley take away from him?</p>",
             "image_url": "https://blainehouse.org/images/slider2/Post-Card-Gov-Residence-Circa-1920.jpeg",
             "winning_electoral_vote_number": 0,
-            "advisor_url": "https://i.ebayimg.com/images/g/dO0AAOSwpHhk4~OM/s-l1600.jpg",
+            "advisor_url": "https://file.garden/aNtjn2887DiA_8HP/ghrwe.png",
             "recommended_reading": "<ul><li><a href=\"https://digitalarchives.maine.gov/view/334962\" target=\"_blank\">Maine State Archives • 1974 election returns</a></li><li><a href=\"https://mainepoliticaldata.com/data/\" target=\"_blank\">Maine Political Data • Town and county returns</a></li></ul>",
             "has_visits": 0,
             "no_electoral_majority_image": "../static/images/2012-no-majority.jpg",
