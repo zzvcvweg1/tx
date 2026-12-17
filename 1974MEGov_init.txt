@@ -297,6 +297,11 @@ function applyTheme(theme) {
           color: #fff;
           border-color: #284310;
       }
+  #map_container {
+    background: #F8F8F8;
+    border-radius: 2px;
+    overflow: hidden;
+  }
       #game_window .inner_window_sign_display {
           background-image: linear-gradient(#fafbf8, #f3f5f0);
           border-color: #c7cdbf;
