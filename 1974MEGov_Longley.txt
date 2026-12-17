@@ -96,7 +96,7 @@ campaignTrail_temp.questions_json = [
         "pk": 446,
         "fields": {
             "priority": 8,
-            "description": "Huh, as the campaign's been heating up you've found yourself getting more and more of a following among the people. All the while Mitchell and Erwin keep brushing us off as a joke. Anything you'd like to say?",
+            "description": "Huh, as the campaign's been heating up you've found yourself getting more and more of a following among the people. All the while, Mitchell and Erwin keep brushing us off as a joke. Anything you'd like to say?",
             "likelihood": 1
         }
     },
@@ -123,7 +123,7 @@ campaignTrail_temp.questions_json = [
         "pk": 447,
         "fields": {
             "priority": -1,
-            "description": "In the final days you've racked up some endorsements and positive media coverage. Your supporters are beaming. Would you like to try and gain a potential political endorsement?",
+            "description": "In the final days, you've racked up some endorsements and positive media coverage. Your supporters are beaming. Would you like to try and gain a potential political endorsement?",
             "likelihood": 1
         }
     },
@@ -296,7 +296,7 @@ campaignTrail_temp.answers_json = [
         "pk": 3623,
         "fields": {
             "question": 438,
-            "description": "I support giving back the land. We caused enough grievances so let's do that so we can move on."
+            "description": "I support giving back the land. We caused enough grievances, so let's do that so we can move on."
         }
     },
     {
@@ -312,7 +312,7 @@ campaignTrail_temp.answers_json = [
         "pk": 3625,
         "fields": {
             "question": 438,
-            "description": "You see, I don't see why I have to get involved in this. It's the federal government's fault for what happened to their land. It could get more innocent parties caught up in this mess too."
+            "description": "You see, I don't see why I have to get involved in this. It's the federal government's fault for what happened to their land. It could get more innocent parties caught up in this mess, too."
         }
     },
     {
@@ -320,7 +320,7 @@ campaignTrail_temp.answers_json = [
         "pk": 3629,
         "fields": {
             "question": 440,
-            "description": "The rot not just in Washington, but even here locally is fascinating. The \"pimps\" really try and nickel and dime you! All the while they take their cake and give us the scraps!"
+            "description": "The rot not just in Washington, but even here locally is fascinating. The \"pimps\" really try to nickel and dime you! All the while, they take their cake and give us the scraps!"
         }
     },
     {
@@ -328,7 +328,7 @@ campaignTrail_temp.answers_json = [
         "pk": 3630,
         "fields": {
             "question": 440,
-            "description": "Once again, we have Washington going against the interests of the people! Maine needs to listen to its people, and if you elect me I will let the TV cameras into the Blaine House!"
+            "description": "Once again, we have Washington going against the interests of the people! Maine needs to listen to its people, and if you elect me, I will let the TV cameras into the Blaine House!"
         }
     },
     {
@@ -344,7 +344,7 @@ campaignTrail_temp.answers_json = [
         "pk": 3639,
         "fields": {
             "question": 443,
-            "description": "Well... looks like it's gonna be Mitchell vs me."
+            "description": "Well... looks like it's gonna be Mitchell vs. me."
         }
     },
     {
@@ -408,7 +408,7 @@ campaignTrail_temp.answers_json = [
         "pk": 12897,
         "fields": {
             "question": 406,
-            "description": "I think I would cut some taxes while also lobbying Washington to do more. Specifically I would cut the gas tax, and need to do an audit on what else we could cut. I feel the state needs to reduce its taxing on the people so much, they can barely afford to fuel their cars as it is."
+            "description": "I think I would cut some taxes while also lobbying Washington to do more. Specifically, I would cut the gas tax, and need to do an audit on what else we could cut. I think the state needs to reduce its taxing on the people so much, they can barely afford to fuel their cars as it is."
         }
     },
     {
@@ -440,7 +440,7 @@ campaignTrail_temp.answers_json = [
         "pk": 12952,
         "fields": {
             "question": 436,
-            "description": "I think I'll try and see if we can extend our use of wood stoves more. This not only will help heat up homes cheaper, but can help our wood industry as well! I'll even look to see if we can help winterize these older homes for low-income people."
+            "description": "I think I'll try and see if we can extend our use of wood stoves more. This will not only help heat up homes more cheaply, but can help our wood industry as well! I'll even look to see if we can help winterize these older homes for low-income people."
         }
     },
     {
