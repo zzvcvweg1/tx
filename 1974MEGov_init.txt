@@ -301,7 +301,7 @@ function applyTheme(theme) {
           background-image: linear-gradient(#fafbf8, #f3f5f0);
           border-color: #c7cdbf;
       }
-      #game_window #results_container, #game_window #results_container *,
+      #game_window #difficulty_mult, #game_window #difficulty_mult *,
       #game_window #final_results_description, #game_window #final_results_description * {
           color: #fff !important;
       }
@@ -318,9 +318,9 @@ function applyTheme(theme) {
           margin: .75em 1em 0;
       }
       #game_window #results_container { overflow-y: auto; }
-      #game_window #overall_vote_statistics table,
-      #game_window #overall_vote_statistics td { background-color: #002968; }
-      #game_window #overall_vote_statistics th { background-color: #38571a; }
+      #game_window #menu_container, #game_window #overall_result_container,
+      #game_window #state_result_container { background: transparent !important; }
+      #game_window #overall_vote_statistics table { color: #111; }
       #game_window #overall_vote_statistics table span { color: transparent !important; }
       #wittyquote { color: #ffffff; }
       .game_header h2 { color: #ffffff; }
