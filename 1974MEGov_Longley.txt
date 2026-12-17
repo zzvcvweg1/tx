@@ -3762,7 +3762,7 @@ HistPVP = ["39.14%", "36.33%", "23.13%", "1.40%"];
 HistHexcolour = ["#858981", "#1874b2", "#c32932", "#b28535"];
 
 campaignTrail_temp.candidate_image_url = "https://file.garden/aNtjn2887DiA_8HP/me.jpg";
-campaignTrail_temp.running_mate_image_url = "https://i.ebayimg.com/images/g/BuQAAOSwv7Fl9qM8/s-l1200.jpg";
+campaignTrail_temp.running_mate_image_url = "https://file.garden/aNtjn2887DiA_8HP/me.png";
 campaignTrail_temp.candidate_last_name = "Longley";
 campaignTrail_temp.running_mate_last_name = "Governor!";
 
