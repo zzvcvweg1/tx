@@ -3755,11 +3755,11 @@ campaignTrail_temp.answer_feedback_json = [
 campaignTrail_temp.player_visits = [];
 campaignTrail_temp.historical_overall = "None";
 campaignTrail_temp.running_mate_state_id = null;
-HistName = ["James Longley", "George Mitchell", "James Erwin", "Leen Jr./Others"];
+HistName = ["James Longley", "George J. Mitchell", "James Erwin", "Leen Jr./Others"];
 HistEV = [0, 0, 0, 0];
 HistPV = ["142,464", "132,219", "84,176", "5,086"];
 HistPVP = ["39.14%", "36.33%", "23.13%", "1.40%"];
-HistHexcolour = ["#929292", "#1874b2", "#c32932", "#b28535"];
+HistHexcolour = ["#858981", "#1874b2", "#c32932", "#b28535"];
 
 campaignTrail_temp.candidate_image_url = "https://file.garden/aNtjn2887DiA_8HP/me.jpg";
 campaignTrail_temp.running_mate_image_url = "https://i.ebayimg.com/images/g/BuQAAOSwv7Fl9qM8/s-l1200.jpg";
