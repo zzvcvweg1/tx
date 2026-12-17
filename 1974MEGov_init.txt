@@ -341,7 +341,7 @@ function applyTheme(theme) {
       #game_window .person_description_window { overflow-y: auto; line-height: 1.32; }
       #game_window #inner_window_4:has(#running_mate_form) { visibility: hidden; }
       #game_window #game_options select { color: #142409; opacity: 1; }
-      #game_window #state_result, #game_window #overall_election_details, #game_window #state_info, #game_window #overall_result, #game_window #state_result_data_summary { overflow-y: auto; }
+      #game_window #state_result, #game_window #overall_election_details, #menu_container, #game_window #state_info, #game_window #overall_result, #game_window #state_result_data_summary { overflow-y: auto; }
     `;
     document.head.appendChild(style);
 }
