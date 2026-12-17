@@ -1,0 +1,420 @@
+campaignTrail_temp.election_json = [
+    {
+        "model": "campaign_trail.election",
+        "pk": 20,
+        "fields": {
+            "year": 1974,
+            "display_year": "1974MEGov",
+            "summary": "It looked to be another average midterm. Then came Watergate and Richard Nixon’s resignation. Here in Maine, popular two-term governor Ken Curtis can’t run again.<p>In his place the Democrats have nominated George Mitchell, a South Portland lawyer running on a “One Maine” platform.</p><p>His Republican opponent is James Erwin, the former attorney general who came within 890 votes of beating Curtis in 1970.</p><p>Then there’s Jim Longley. The Lewiston insurance man missed the filing deadline for the Democratic primary. Now he’s running as an independent on a promise to cut waste in Augusta.</p><p>With prices going up and public confidence in government at a low ebb, this ought to be a walk for Mitchell. Just how many votes can Longley take away from him?</p>",
+            "image_url": "https://blainehouse.org/images/slider2/Post-Card-Gov-Residence-Circa-1920.jpeg",
+            "winning_electoral_vote_number": 0,
+            "advisor_url": "https://i.ebayimg.com/images/g/dO0AAOSwpHhk4~OM/s-l1600.jpg",
+            "recommended_reading": "<ul><li><a href=\"https://digitalarchives.maine.gov/view/334962\" target=\"_blank\">Maine State Archives • 1974 election returns</a></li><li><a href=\"https://mainepoliticaldata.com/data/\" target=\"_blank\">Maine Political Data • Town and county returns</a></li></ul>",
+            "has_visits": 0,
+            "no_electoral_majority_image": "../static/images/2012-no-majority.jpg",
+            "recommended_reading_enabled": true
+        }
+    }
+];
+
+campaignTrail_temp.temp_election_list = [
+    {
+        "id": 20,
+        "year": 1974,
+        "is_premium": 0,
+        "display_year": "1974MEGov"
+    }
+];
+
+RecReading = true;
+
+campaignTrail_temp.credits = "Not Dan Bryan";
+
+campaignTrail_temp.global_parameter_json = [
+    {
+        "model": "campaign_trail.global_parameter",
+        "pk": 1,
+        "fields": {
+            "vote_variable": 1.125,
+            "max_swing": 0.12,
+            "start_point": 0.94,
+            "candidate_issue_weight": 10,
+            "running_mate_issue_weight": 0,
+            "issue_stance_1_max": -0.71,
+            "issue_stance_2_max": -0.3,
+            "issue_stance_3_max": -0.125,
+            "issue_stance_4_max": 0.125,
+            "issue_stance_5_max": 0.3,
+            "issue_stance_6_max": 0.71,
+            "global_variance": 0.01,
+            "state_variance": 0.005,
+            "question_count": 15,
+            "default_map_color_hex": "#C9C9C9",
+            "no_state_map_color_hex": "#999999"
+        }
+    }
+];
+
+campaignTrail_temp.candidate_json = [
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 92,
+        "fields": {
+            "first_name": "James",
+            "last_name": "Longley",
+            "election": 20,
+            "party": "Independent",
+            "state": "Lewiston",
+            "priority": 1,
+            "description": "Jim Longley is the owner of Longley Associates of Lewiston. He has made a name for himself serving on Governor Curtis’s Maine Management and Cost Survey Commission. He attempted to run for the Democratic nomination, but forgot to submit the paperwork on time. Therefore, he is running as an independent against Muskie protégé George Mitchell and former Attorney General of Maine James Erwin. \n\n<p> His outsider credentials are being put to the test in a year when distrust in government has hit an all-time high. The polls show him third behind Mitchell and Erwin. Can he ride the waves of dissatisfaction to the Blaine House? Or will Gerry Ford's pardon make Mitchell Maine's next governor? ",
+            "color_hex": "#929292",
+            "secondary_color_hex": null,
+            "is_active": 1,
+            "image_url": "https://file.garden/aNtjn2887DiA_8HP/me.jpg",
+            "electoral_victory_message": "<h3>Holy smokes, Jim, you won!</h3><p>Everyone thought Mitchell had it in the bag, but I guess the media was wrong. You get some calls from Mitchell and Erwin and they are all polite. You embrace your wife and kids before stepping in front of the cameras.</p><p>You honor your pledge to serve one term and retire in 1979. Your time is defined by spats with the state legislature, Native American activists, banning billboards, and trying to keep the peace.</p><p>Joe Brennan will succeed you in the Blaine House. You make it a year of retirement before succumbing to cancer in 1980. Your son Jim Jr. will go on to be a congressman before losing to Angus King in 1998.</p>",
+            "electoral_loss_message": "<h3>Well, Jim, this was to be expected.</h3><p>Mitchell has ridden the blue wave to the Blaine House, and from the looks of it most Republicans have been victims. Though that Bill Cohen has somehow survived and won in a landslide. Maybe he will be important someday?</p><p>As for you, go home and get some rest. You still have your insurance agency to look after.</p>",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 93,
+        "fields": {
+            "first_name": "George J.",
+            "last_name": "Mitchell",
+            "election": 20,
+            "party": "Democrat",
+            "state": "Maine",
+            "priority": 2,
+            "description": "",
+            "color_hex": "#1874b2",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://www.irishamerica.com/wp-content/uploads/2022/05/1999-george-mitchell-945x1024.jpg",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 94,
+        "fields": {
+            "first_name": "James",
+            "last_name": "Erwin",
+            "election": 20,
+            "party": "Republican",
+            "state": "Maine",
+            "priority": 3,
+            "description": "",
+            "color_hex": "#c32932",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 95,
+        "fields": {
+            "first_name": "",
+            "last_name": "Leen Jr./Others",
+            "election": 20,
+            "party": "Independent / Others",
+            "state": "Maine",
+            "priority": 4,
+            "description": "",
+            "color_hex": "#b28535",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": "",
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 99,
+        "fields": {
+            "first_name": "",
+            "last_name": "",
+            "election": 20,
+            "party": "",
+            "state": "Maine",
+            "priority": 7,
+            "description": "",
+            "color_hex": "#999999",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": "",
+            "candidate_score": 1,
+            "running_mate": true
+        }
+    }
+];
+
+campaignTrail_temp.running_mate_json = [
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 1,
+        "fields": {
+            "candidate": 92,
+            "running_mate": 99
+        }
+    }
+];
+
+campaignTrail_temp.opponents_default_json = [
+    {
+        "election": 20,
+        "candidates": [
+            92,
+            93,
+            94,
+            95
+        ]
+    }
+];
+
+campaignTrail_temp.opponents_weighted_json = [
+    {
+        "election": 20,
+        "candidates": [
+            92,
+            93,
+            94,
+            95
+        ]
+    }
+];
+
+campaignTrail_temp.modBoxTheme = {
+    "header_color": "#38571a",
+    "header_text_color": "#ffffff",
+    "header_text_shadow": "1px 1px 2px rgba(0, 0, 0, 0.7)",
+    "description_background_color": "#f8f8f8",
+    "description_text_color": "#000000",
+    "main_color": "#002e7a",
+    "secondary_color": "#002e7a",
+    "secondary_hover_color": "#264d8e",
+    "scrollbar_color": "#38571a #e7eadf",
+    "scrollbar_width": "auto",
+    "image_border": "4px solid #ffffff",
+    "ui_text_color": "#ffffff"
+};
+
+jet_data = {
+    "headerColor": "#38571a",
+    "headerTextColor": "#ffffff",
+    "windowColor": "#002e7a",
+    "containerColor": "#002e7a",
+    "innerWindowColor": "#38571a",
+    "innerWindowTextColor": "#000000",
+    "descriptionWindowColor": "#f8f8f8",
+    "descriptionWindowTextColor": "#000000",
+    "startButtonColor": "#38571a",
+    "bannerImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/1974_Maine_gubernatorial_election_results_map_by_county.svg/1280px-1974_Maine_gubernatorial_election_results_map_by_county.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+    "backgroundImageUrl": "https://www.portlandoldport.com/wp-content/uploads/2023/12/TBT-XMAS.jpg",
+    "gameTitle": "The Pine Tree Trail",
+    "customQuote": "\"My election says the voters are no longer going to tolerate partisan politics\" - James Longley",
+    "quoteTextColor": "#ffffff",
+    "endingTextColor": "#ffffff",
+    "modBoxTheme": {
+        "header_color": "#38571a",
+        "header_text_color": "#ffffff",
+        "header_image_url": "",
+        "header_text_shadow": "1px 1px 2px rgba(0, 0, 0, 0.7)",
+        "header_font": "",
+        "header_margin": "",
+        "description_background_color": "#f8f8f8",
+        "description_text_color": "#000000",
+        "main_color": "#002e7a",
+        "secondary_color": "#002e7a",
+        "secondary_hover_color": "#264d8e",
+        "scrollbar_color": "#38571a #e7eadf",
+        "scrollbar_width": "auto",
+        "image_border": "4px solid #ffffff",
+        "election_image_display": "",
+        "ui_text_color": "#ffffff"
+    }
+};
+
+//#startcode
+function applyTheme(theme) {
+    const gameHeader = document.querySelector(".game_header");
+    if (gameHeader && theme.coloring_title) {
+        gameHeader.style.backgroundColor = theme.coloring_title;
+    }
+
+    const gameWindow = document.getElementById("game_window");
+    if (gameWindow && theme.coloring_window) {
+        gameWindow.style.backgroundColor = theme.coloring_window;
+    }
+
+    const container = document.querySelector(".container");
+    if (container && theme.coloring_container) {
+        container.style.backgroundColor = theme.coloring_container;
+    }
+
+    const headerImg = document.getElementById("header");
+    if (headerImg && theme.header_image) {
+        headerImg.src = theme.header_image;
+    }
+
+    if (theme.body_background) {
+        document.body.style.backgroundImage = `url("${theme.body_background}")`;
+        document.body.style.backgroundSize = "cover";
+        document.body.style.backgroundAttachment = "fixed";
+    }
+
+    const style = document.createElement("style");
+    style.textContent = `
+      #game_window #state_info h3, #game_window #overall_result h3,
+      #game_window #state_result h3, #game_window .overlay_window h3,
+      #game_window .inner_window_question h3 {
+          background-color: #38571a;
+          background-image: linear-gradient(#3e5e20, #365419) !important;
+          color: #fff;
+          border-color: #284310;
+      }
+      #game_window .inner_window_sign_display {
+          background-image: linear-gradient(#fafbf8, #f3f5f0);
+          border-color: #c7cdbf;
+      }
+      #game_window #results_container, #game_window #results_container *,
+      #game_window #final_results_description, #game_window #final_results_description * {
+          color: #fff !important;
+      }
+      #game_window #final_results_description h3 {
+          font-size: 1.65em;
+          font-weight: 800;
+          line-height: 1.12;
+          padding: .42em .4em .12em;
+          margin: 0;
+          text-align: center;
+      }
+      #game_window #final_results_description p {
+          line-height: 1.36;
+          margin: .75em 1em 0;
+      }
+      #game_window #results_container { overflow-y: auto; }
+      #game_window #overall_vote_statistics table,
+      #game_window #overall_vote_statistics td { background-color: #002968; }
+      #game_window #overall_vote_statistics th { background-color: #38571a; }
+      #game_window #overall_vote_statistics table span { color: transparent !important; }
+      #wittyquote { color: #ffffff; }
+      .game_header h2 { color: #ffffff; }
+      .inner_window_w_desc { background-color: #38571a !important; color: #000000; }
+      .inner_window_front, .person_description_window, .election_description_window, .description_window_small { background-color: #f8f8f8 !important; color: #000000; }
+      .campaign_trail_start_emphasis { background-color: #38571a !important; }
+      #game_window { background-image: linear-gradient(#04337d, #002d76) !important; }
+      #game_window .game_header, #game_window .inner_window_w_desc { background-image: linear-gradient(#3c5b1e, #365419) !important; }
+      #game_window .election_description_window, #election_description_window {
+          max-height: 245px;
+          overflow-y: scroll !important;
+          scrollbar-color: #38571a #e7eadf;
+          scrollbar-gutter: stable;
+          box-sizing: border-box;
+          line-height: 1.36;
+          padding: 8px 12px;
+      }
+      #game_window .person_description_window { overflow-y: auto; line-height: 1.32; }
+      #game_window #inner_window_4:has(#running_mate_form) { visibility: hidden; }
+      #game_window #game_options select { color: #142409; opacity: 1; }
+      #game_window #state_result, #game_window #overall_election_details, #game_window #state_info, #game_window #overall_result, #game_window #state_result_data_summary { overflow-y: auto; }
+    `;
+    document.head.appendChild(style);
+}
+
+corrr = "\n              <h2>The Pine Tree Trail</h2><font id=\"wittyquote\" size=\"4\"><em>\"My election says the voters are no longer going to tolerate partisan politics\" - James Longley</em></font>\n            ";
+
+(function () {
+const theme = window.nct_stuff?.themes?.[window.nct_stuff.selectedTheme] || {};
+
+// define / override theme values
+theme.coloring_title     = "#38571a";
+theme.coloring_window    = "#002e7a";
+theme.coloring_container = "#002e7a";
+theme.header_image = "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/1974_Maine_gubernatorial_election_results_map_by_county.svg/1280px-1974_Maine_gubernatorial_election_results_map_by_county.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail";
+theme.body_background = "https://www.portlandoldport.com/wp-content/uploads/2023/12/TBT-XMAS.jpg";
+
+applyTheme(theme);
+const game = document.getElementById("game_window");
+campaignTrail_temp.HomeStateText = "Hometown:";
+campaignTrail_temp.candidate_dropout_json = [];
+const direct = campaignTrail_temp.game_types?.find(type => type.id === 0);
+if (direct) {
+    direct.active = true;
+    direct.name = "Statewide popular vote";
+    direct.desc = "The candidate with the most votes across Maine’s 16 counties wins the Blaine House.";
+    campaignTrail_temp.default_game_type = 0;
+}
+let back = false;
+game.addEventListener("click", event => {
+    back = !!event.target.closest("#opponent_selection_id_back");
+}, true);
+const observer = new MutationObserver(records => {
+    if (campaignTrail_temp.election_json[0]?.fields.display_year !== "1974MEGov") {
+        observer.disconnect();
+        return;
+    }
+    if (game.querySelector("#running_mate_id_button")) {
+        game.querySelector(back ? "#running_mate_id_back" : "#running_mate_id_button").click();
+        return;
+    }
+    const mode = game.querySelector("#game_type_id");
+    if (mode && !mode.disabled) {
+        mode.value = direct ? "0" : "1";
+        mode.selectedOptions[0].textContent = "Statewide popular vote";
+        mode.disabled = true;
+        game.querySelector("#opponent_selection_description_window").textContent =
+            "The candidate with the most votes across Maine’s 16 counties wins the Blaine House.";
+    }
+    game.querySelector('#sort_tab option[value="2"]')?.remove();
+    for (const record of records) {
+        for (const root of record.addedNodes) {
+            if (!root.isConnected) continue;
+            const nodes = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+            for (let node = root; node; node = nodes.nextNode()) {
+                if (node.nodeType !== 3 || node.parentElement?.closest("script,style")) continue;
+                const label = node.data.replace(/STATE RESULTS/g, "COUNTY RESULTS")
+                    .replace(/STATE SUMMARY/g, "COUNTY SUMMARY")
+                    .replace(/State Results/g, "County Results").replace(/Results by State/g, "Results by County")
+                    .replace(/State Summary/g, "County Summary").replace(/State Details/g, "County Details")
+                    .replace(/ELECTORAL VOTES/g, "STATEWIDE VOTE").replace(/Latest Polls\/Electoral Map/g, "Latest Polls/County Map")
+                    .replace(/Data by State/g, "Data by County").replace(/Closest States/g, "Closest Counties")
+                    .replace(/View states by/g, "View counties by").replace(/a state to view/g, "a county to view")
+                    .replace(/for that state/g, "for that county").replace(/Select a state/g, "Select a county")
+                    .replace(/No state selected/g, "No county selected").replace(/No state results/g, "No county results")
+                    .replace(/National Results/g, "Statewide Results").replace(/NATIONAL RESULTS/g, "STATEWIDE RESULTS")
+                    .replace(/Select a State/g, "Select a County").replace(/this state are/g, "this county are")
+                    .replace(/State Margins/g, "County Margins").replace(/National Polls/g, "Statewide Polls");
+                if (label !== node.data) node.data = label;
+            }
+        }
+    }
+});
+observer.observe(game, { childList: true, subtree: true });
+
+})();
+//#endcode
